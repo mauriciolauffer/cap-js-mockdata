@@ -31,7 +31,7 @@
     "test:ci": "vitest run"
   },
   "dependencies": {
-    "@faker-js/faker": "^8.4.1",
+    "@faker-js/faker": "^10.5.0",
     "json-2-csv": "^5.5.1"
   },
   "devDependencies": {
