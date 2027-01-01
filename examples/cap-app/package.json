@@ -6,7 +6,7 @@
     "add": "cds add mockdata"
   },
   "dependencies": {
-    "@sap/cds": ">=7",
+    "@sap/cds": "^10.2.3",
     "cap-js-mockdata": "*"
   },
   "devDependencies": {
